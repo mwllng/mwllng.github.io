@@ -1,6 +1,6 @@
 {
   "../../../Users/linglingwang/Downloads/个人网站/node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-BYAQJgfJ.js",
+    "file": "_next/static/chunks/layout-segment-context-DDeg9ey6.js",
     "name": "layout-segment-context",
     "src": "../../../Users/linglingwang/Downloads/个人网站/node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -22,7 +22,7 @@
     "name": "rolldown-runtime"
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-Bdgk8PEu.js",
+    "file": "_next/static/chunks/index-b_teS7iB.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
